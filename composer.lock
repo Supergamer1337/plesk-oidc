@@ -69,21 +69,20 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-15T19:58:26+00:00",
-            "published-time": "2026-11-15T19:58:39+00:00"
+            "time": "2026-11-15T19:58:26+00:00"
         },
         {
             "name": "plesk/pm-api-stubs",
-            "version": "18.0.76",
+            "version": "18.0.82",
             "source": {
                 "type": "git",
                 "url": "https://github.com/plesk/pm-api-stubs.git",
-                "reference": "7c43ed16c57db1bad6a51058d80200c37588c8be"
+                "reference": "0714936339d95a5e8fced4ba233926fbb3abc296"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/plesk/pm-api-stubs/zipball/7c43ed16c57db1bad6a51058d80200c37588c8be",
-                "reference": "7c43ed16c57db1bad6a51058d80200c37588c8be",
+                "url": "https://api.github.com/repos/plesk/pm-api-stubs/zipball/0714936339d95a5e8fced4ba233926fbb3abc296",
+                "reference": "0714936339d95a5e8fced4ba233926fbb3abc296",
                 "shasum": ""
             },
             "require": {
@@ -108,10 +107,9 @@
             "description": "Plesk Extensions API PHP files stubs for IDE.",
             "support": {
                 "issues": "https://github.com/plesk/pm-api-stubs/issues",
-                "source": "https://github.com/plesk/pm-api-stubs/tree/18.0.76"
+                "source": "https://github.com/plesk/pm-api-stubs/tree/18.0.82"
             },
-            "time": "2026-02-18T13:03:53+00:00",
-            "published-time": "2026-02-18T13:13:23+00:00"
+            "time": "2026-11-30T10:03:11+00:00"
         },
         {
             "name": "plesk/zf1",
@@ -161,8 +159,7 @@
             "support": {
                 "source": "https://github.com/plesk/zf1/tree/1.12.17-patch22"
             },
-            "time": "2025-03-19T13:32:52+00:00",
-            "published-time": "2025-03-19T13:33:33+00:00"
+            "time": "2025-03-19T13:32:52+00:00"
         },
         {
             "name": "psr/container",
@@ -210,8 +207,7 @@
                 "issues": "https://github.com/php-fig/container/issues",
                 "source": "https://github.com/php-fig/container/tree/1.1.2"
             },
-            "time": "2021-11-05T16:50:12+00:00",
-            "published-time": "2021-11-05T16:53:52+00:00"
+            "time": "2021-11-05T16:50:12+00:00"
         },
         {
             "name": "psr/http-factory",
@@ -266,8 +262,7 @@
             "support": {
                 "source": "https://github.com/php-fig/http-factory"
             },
-            "time": "2024-04-15T12:06:14+00:00",
-            "published-time": "2024-05-10T07:32:19+00:00"
+            "time": "2024-04-15T12:06:14+00:00"
         },
         {
             "name": "psr/http-message",
@@ -320,8 +315,7 @@
             "support": {
                 "source": "https://github.com/php-fig/http-message/tree/2.0"
             },
-            "time": "2023-04-04T09:54:51+00:00",
-            "published-time": "2023-04-04T09:55:35+00:00"
+            "time": "2023-04-04T09:54:51+00:00"
         },
         {
             "name": "psr/http-server-handler",
@@ -377,8 +371,7 @@
             "support": {
                 "source": "https://github.com/php-fig/http-server-handler/tree/1.0.2"
             },
-            "time": "2023-04-10T20:06:20+00:00",
-            "published-time": "2023-04-10T20:07:30+00:00"
+            "time": "2023-04-10T20:06:20+00:00"
         },
         {
             "name": "psr/http-server-middleware",
@@ -435,8 +428,7 @@
                 "issues": "https://github.com/php-fig/http-server-middleware/issues",
                 "source": "https://github.com/php-fig/http-server-middleware/tree/1.0.2"
             },
-            "time": "2023-04-11T06:14:47+00:00",
-            "published-time": "2023-04-11T06:15:22+00:00"
+            "time": "2023-04-11T06:14:47+00:00"
         }
     ],
     "aliases": [],
@@ -448,5 +440,5 @@
         "php": "^8.4"
     },
     "platform-dev": {},
-    "plugin-api-version": "2.11.0"
+    "plugin-api-version": "2.9.0"
 }
